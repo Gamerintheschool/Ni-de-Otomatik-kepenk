@@ -1,0 +1,172 @@
+import React from 'react';
+import { Button } from './ui/button';
+import { Card, CardContent } from './ui/card';
+import { Star, ArrowRight, Phone } from 'lucide-react';
+import { testimonials, companyInfo } from '../mock';
+
+export const TestimonialsPage = ({ onNavigate }) => {
+  return (
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-slate-50 to-white py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+              Müşteri Referansları
+            </h1>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Memnun müşterilerimizin deneyimlerini okuyun. Kaliteli hizmet ve müşteri memnuniyeti önceliğimizdir.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Grid */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {testimonials.map((testimonial) => (
+              <Card key={testimonial.id} className="hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <CardContent className="p-8">
+                  <div className="flex items-center mb-6">
+                    <div className="flex space-x-1">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+                      ))}
+                    </div>
+                    <span className="ml-2 text-sm text-gray-500">
+                      {new Date(testimonial.date).toLocaleDateString('tr-TR')}
+                    </span>
+                  </div>
+                  
+                  <blockquote className="text-gray-700 text-lg leading-relaxed mb-6">
+                    "{testimonial.comment}"
+                  </blockquote>
+                  
+                  <div className="border-t border-gray-100 pt-6">
+                    <div className="flex items-center">
+                      <div className="w-12 h-12 bg-gradient-to-br from-slate-100 to-slate-200 rounded-full flex items-center justify-center mr-4">
+                        <span className="text-slate-700 font-semibold text-lg">
+                          {testimonial.name.charAt(0)}
+                        </span>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-slate-900 text-lg">{testimonial.name}</p>
+                        <p className="text-gray-600">{testimonial.business}</p>
+                        <p className="text-sm text-gray-500">{testimonial.location}</p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Stats Section */}
+      <section className="py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Rakamlarla Nigtel
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Yılların tecrübesi ve müşteri memnuniyeti odaklı hizmet anlayışımızın sonuçları
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">500+</div>
+                <div className="text-gray-600">Tamamlanan Proje</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">100%</div>
+                <div className="text-gray-600">Müşteri Memnuniyeti</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">5+</div>
+                <div className="text-gray-600">Yıllık Tecrübe</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">24/7</div>
+                <div className="text-gray-600">Acil Servis</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-r from-slate-800 to-slate-700">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+            Siz de Memnun Müşterilerimize Katılın
+          </h2>
+          <p className="text-xl text-slate-200 mb-8">
+            Profesyonel kepenk çözümleri için bugün bizimle iletişime geçin. Ücretsiz keşif ve teklif hizmeti.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button
+              onClick={() => window.open(`tel:${companyInfo.phone}`, '_self')}
+              size="lg"
+              className="bg-white text-slate-800 hover:bg-gray-100 px-8 py-4 text-lg rounded-xl transition-all duration-300"
+            >
+              <Phone className="mr-2 w-5 h-5" />
+              Hemen Ara: {companyInfo.phone}
+            </Button>
+            <Button
+              onClick={() => onNavigate('/contact')}
+              variant="outline"
+              size="lg"
+              className="border-white text-white hover:bg-white hover:text-slate-800 px-8 py-4 text-lg rounded-xl transition-all duration-300"
+            >
+              Teklif Formu Doldur
+              <ArrowRight className="ml-2 w-4 h-4" />
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Recent Projects Preview */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-12">
+              Son Projelerimizden Örnekler
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {[
+                { type: "Otomatik Kepenk", location: "Niğde Merkez", desc: "Market kepenk montajı" },
+                { type: "Güvenlik Kepenkleri", location: "Niğde", desc: "Eczane güvenlik kepenkleri" },
+                { type: "Manuel Kepenk", location: "Niğde", desc: "Kuaför kepenk sistemleri" }
+              ].map((project, index) => (
+                <Card key={index} className="hover:shadow-lg transition-all duration-300">
+                  <CardContent className="p-6">
+                    <div className="bg-gradient-to-br from-slate-100 to-slate-200 rounded-lg h-48 mb-4 flex items-center justify-center">
+                      <span className="text-gray-500">Proje Görseli</span>
+                    </div>
+                    <h3 className="font-semibold text-slate-900 mb-2">{project.type}</h3>
+                    <p className="text-gray-600 text-sm mb-1">{project.desc}</p>
+                    <p className="text-gray-500 text-sm">{project.location}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
