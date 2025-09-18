@@ -1,7 +1,7 @@
 import React from 'react';
 import { Button } from './ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
-import { Zap, Hand, Shield, Wrench, Award, Clock, ShieldCheck, ArrowRight, Star } from 'lucide-react';
+import { Zap, Hand, Shield, Wrench, Award, Clock, ShieldCheck, ArrowRight, Star, MapPin, Phone } from 'lucide-react';
 import { companyInfo, services, features, testimonials } from '../mock';
 
 const iconMap = {
