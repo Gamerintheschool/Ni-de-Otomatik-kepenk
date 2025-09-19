@@ -85,14 +85,20 @@ export const ServicesPage = ({ onNavigate }) => {
                     </div>
                   </div>
 
-                  {/* Image Placeholder */}
+                  {/* Image */}
                   <div className="flex-1">
-                    <div className="bg-gradient-to-br from-slate-100 to-slate-200 rounded-2xl h-80 flex items-center justify-center">
-                      <div className="text-center text-gray-500">
-                        <IconComponent className="w-16 h-16 mx-auto mb-4 text-slate-400" />
-                        <p className="text-lg font-medium">{service.title}</p>
-                        <p className="text-sm">Görsel yakında eklenecek</p>
-                      </div>
+                    <div className="rounded-2xl overflow-hidden shadow-lg">
+                      <img 
+                        src={
+                          service.id === 1 
+                            ? "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/m7w6h7sp_14.png" // Otomatik kepenk
+                            : service.id === 2 
+                            ? "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/w2eu4mor_13.png" // Manuel kepenk
+                            : "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/gl2d9f1d_9.png" // Güvenlik kepenkleri
+                        }
+                        alt={service.title}
+                        className="w-full h-80 object-cover"
+                      />
                     </div>
                   </div>
                 </div>
