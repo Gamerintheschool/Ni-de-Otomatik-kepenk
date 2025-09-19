@@ -22,7 +22,7 @@ export const ServicesPage = ({ onNavigate }) => {
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               İhtiyacınıza uygun profesyonel kepenk çözümleri ile güvenli ve konforlu alanlar oluşturuyoruz. 
-              {companyInfo.serviceArea} bölgesinde hizmet veriyoruz.
+              Tüm Türkiye'ye hızlı kargo ve kurulum desteği sağlıyoruz.
             </p>
           </div>
         </div>
