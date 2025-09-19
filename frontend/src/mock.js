@@ -14,36 +14,36 @@ export const services = [
   {
     id: 1,
     title: "Otomatik Kepenk",
-    description: "Modern kumanda sistemleri ile uzaktan kontrol edilebilen, dayanıklı otomatik kepenk çözümleri.",
+    description: "Modern kumanda sistemleri ile uzaktan kontrol edilebilen, dayanıklı otomatik kepenk çözümleri. Tüm Türkiye'ye kargo ve kolay kurulum imkanı.",
     features: [
       "Uzaktan kumanda ile kontrol",
-      "Sessiz çalışma",
-      "Güvenlik sensörleri",
-      "Dayanıklı motor sistemi"
+      "Tüm Türkiye'ye hızlı kargo",
+      "Kolay kurulum rehberi",
+      "7/24 teknik destek"
     ],
     icon: "Zap"
   },
   {
     id: 2,
     title: "Manuel Kepenk",
-    description: "Ekonomik ve pratik çözümler sunan, uzun ömürlü manuel kepenk sistemleri.",
+    description: "Ekonomik ve pratik çözümler sunan, uzun ömürlü manuel kepenk sistemleri. Türkiye genelinde hızlı teslimat ve kurulum desteği.",
     features: [
       "Ekonomik çözüm",
-      "Kolay kullanım",
-      "Minimum bakım",
-      "Dayanıklı malzeme"
+      "Hızlı kargo teslimat",
+      "Kurulum video rehberi",
+      "Uzun ömürlü garanti"
     ],
     icon: "Hand"
   },
   {
     id: 3,
     title: "Güvenlik Kepenkleri",
-    description: "Maksimum güvenlik için özel tasarlanmış, sağlam yapıdaki güvenlik kepenk sistemleri.",
+    description: "Maksimum güvenlik için özel tasarlanmış, sağlam yapıdaki güvenlik kepenk sistemleri. Türkiye'nin her yerine güvenli teslimat.",
     features: [
-      "Yüksek güvenlik",
-      "Hırsızlık koruması",
-      "Dayanıklı çelik yapı",
-      "Özel kilit sistemleri"
+      "Yüksek güvenlik standardı",
+      "Profesyonel ambalajlama",
+      "Tüm Türkiye kargo ağı",
+      "Uzman kurulum desteği"
     ],
     icon: "Shield"
   }
