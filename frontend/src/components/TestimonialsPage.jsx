@@ -75,57 +75,57 @@ export const TestimonialsPage = ({ onNavigate }) => {
             {[
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/wtn55zfu_1.png",
-                type: "Endüstriyel Kepenk", 
+                customer: "Ali Yılmaz", 
                 location: "İstanbul", 
-                desc: "Büyük sanayi kepenk sistemi" 
+                comment: "Mükemmel işçilik, çok memnun kaldık!" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/0jbdy4to_2.png",
-                type: "Otomatik Kepenk", 
+                customer: "Mehmet Şahin", 
                 location: "Ankara", 
-                desc: "Modern otomatik kepenk montajı" 
+                comment: "Kaliteli malzeme ve hızlı montaj" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/cltjq3ld_3.png",
-                type: "Güvenlik Kepenkleri", 
+                customer: "Ayşe Demir", 
                 location: "İzmir", 
-                desc: "Residential güvenlik kepenk" 
+                comment: "Çok güvenli hissediyoruz, teşekkürler" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/hk95kfz2_4.png",
-                type: "Manuel Kepenk", 
+                customer: "Fatma Kaya", 
                 location: "Bursa", 
-                desc: "Ekonomik manuel kepenk çözümü" 
+                comment: "Sorunsuz çalışıyor, harika bir hizmet" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/s8oukewp_5.png",
-                type: "Endüstriyel Kepenk", 
+                customer: "Hasan Özkan", 
                 location: "Adana", 
-                desc: "Büyük ölçekli sanayi kepenkleri" 
+                comment: "Profesyonel ekip, zamanında teslimat" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/a2tfibuz_6.png",
-                type: "Otomatik Kepenk", 
+                customer: "Zeynep Çelik", 
                 location: "Antalya", 
-                desc: "Yüksek kalite otomatik sistem" 
+                comment: "Ürün kalitesi gerçekten çok iyi" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/ltihnlkd_7.png",
-                type: "Güvenlik Kepenkleri", 
+                customer: "İbrahim Şen", 
                 location: "Trabzon", 
-                desc: "Dayanıklı güvenlik kepenk montajı" 
+                comment: "Güvenilir firma, herkese tavsiye ederim" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/lmhtpegm_8.png",
-                type: "Manuel Kepenk", 
+                customer: "Emine Aksoy", 
                 location: "Konya", 
-                desc: "Şık manuel kepenk tasarımı" 
+                comment: "Mükemmel kurulum, çok beğendik" 
               },
               { 
                 image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/083n5x6m_9.png",
-                type: "Residential Kepenk", 
+                customer: "Mustafa Yıldız", 
                 location: "Samsun", 
-                desc: "Ev tipi kepenk sistemleri" 
+                comment: "Fiyat performans açısından çok başarılı" 
               }
             ].map((project, index) => (
               <Card key={index} className="hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
@@ -133,15 +133,24 @@ export const TestimonialsPage = ({ onNavigate }) => {
                   <div className="relative">
                     <img 
                       src={project.image} 
-                      alt={project.desc}
+                      alt={`${project.customer} - Kepenk projesi`}
                       className="w-full h-64 object-cover rounded-t-lg"
                     />
                     <div className="absolute inset-0 bg-black bg-opacity-10 rounded-t-lg hover:bg-opacity-5 transition-all duration-300"></div>
                   </div>
                   <div className="p-6">
-                    <h3 className="font-semibold text-slate-900 mb-2 text-lg">{project.type}</h3>
-                    <p className="text-gray-600 text-sm mb-2">{project.desc}</p>
-                    <p className="text-gray-500 text-sm font-medium">{project.location}</p>
+                    <div className="flex items-center mb-3">
+                      <div className="w-10 h-10 bg-gradient-to-br from-slate-100 to-slate-200 rounded-full flex items-center justify-center mr-3">
+                        <span className="text-slate-700 font-semibold">
+                          {project.customer.charAt(0)}
+                        </span>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-slate-900">{project.customer}</p>
+                        <p className="text-sm text-gray-500">{project.location}</p>
+                      </div>
+                    </div>
+                    <p className="text-gray-600 text-sm italic">"{project.comment}"</p>
                   </div>
                 </CardContent>
               </Card>
