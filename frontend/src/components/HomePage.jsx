@@ -155,7 +155,7 @@ export const HomePage = ({ onNavigate }) => {
                   <p className="text-gray-700 mb-4 leading-relaxed">"{testimonial.comment}"</p>
                   <div className="border-t pt-4">
                     <p className="font-semibold text-slate-900">{testimonial.name}</p>
-                    <p className="text-sm text-gray-600">{testimonial.business} - {testimonial.location}</p>
+                    <p className="text-sm text-gray-600">{testimonial.location}</p>
                   </div>
                 </CardContent>
               </Card>
