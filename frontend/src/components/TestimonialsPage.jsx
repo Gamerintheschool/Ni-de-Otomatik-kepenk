@@ -181,58 +181,45 @@ export const TestimonialsPage = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Recent Projects Preview */}
+      {/* Stats Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-12">
-              Son Projelerimizden Örnekler
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Rakamlarla Nigtel
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[
-                { 
-                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/wtn55zfu_1.png",
-                  type: "Otomatik Kepenk", 
-                  location: "Niğde", 
-                  desc: "Modern otomatik kepenk sistemi" 
-                },
-                { 
-                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/0jbdy4to_2.png",
-                  type: "Güvenlik Kepenkleri", 
-                  location: "Niğde Merkez", 
-                  desc: "Güvenlik kepenk montajı" 
-                },
-                { 
-                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/cltjq3ld_3.png",
-                  type: "Manuel Kepenk", 
-                  location: "Niğde", 
-                  desc: "Dayanıklı manuel kepenk" 
-                },
-                { 
-                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/hk95kfz2_4.png",
-                  type: "Otomatik Kepenk", 
-                  location: "Niğde Merkez", 
-                  desc: "Profesyonel kepenk çözümü" 
-                }
-              ].map((project, index) => (
-                <Card key={index} className="hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
-                  <CardContent className="p-0">
-                    <div className="relative">
-                      <img 
-                        src={project.image} 
-                        alt={project.desc}
-                        className="w-full h-48 object-cover rounded-t-lg"
-                      />
-                      <div className="absolute inset-0 bg-black bg-opacity-20 rounded-t-lg"></div>
-                    </div>
-                    <div className="p-4">
-                      <h3 className="font-semibold text-slate-900 mb-2">{project.type}</h3>
-                      <p className="text-gray-600 text-sm mb-1">{project.desc}</p>
-                      <p className="text-gray-500 text-sm">{project.location}</p>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Yılların tecrübesi ve müşteri memnuniyeti odaklı hizmet anlayışımızın sonuçları
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="bg-slate-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">1000+</div>
+                <div className="text-gray-600">Tamamlanan Proje</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-slate-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">81</div>
+                <div className="text-gray-600">İl'e Teslimat</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-slate-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">7+</div>
+                <div className="text-gray-600">Yıllık Tecrübe</div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-slate-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="text-4xl font-bold text-slate-800 mb-2">%98</div>
+                <div className="text-gray-600">Müşteri Memnuniyeti</div>
+              </div>
             </div>
           </div>
         </div>
