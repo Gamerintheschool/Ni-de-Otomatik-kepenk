@@ -53,20 +53,6 @@ export const TestimonialsPage = ({ onNavigate }) => {
                   <blockquote className="text-gray-700 text-lg leading-relaxed mb-6">
                     "{testimonial.comment}"
                   </blockquote>
-                  
-                  <div className="border-t border-gray-100 pt-6">
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-gradient-to-br from-slate-100 to-slate-200 rounded-full flex items-center justify-center mr-4">
-                        <span className="text-slate-700 font-semibold text-lg">
-                          {testimonial.name.charAt(0)}
-                        </span>
-                      </div>
-                      <div>
-                        <p className="font-semibold text-slate-900 text-lg">{testimonial.name}</p>
-                        <p className="text-sm text-gray-500">{testimonial.location}</p>
-                      </div>
-                    </div>
-                  </div>
                 </CardContent>
               </Card>
             ))}
