@@ -53,66 +53,66 @@ export const testimonials = [
   {
     id: 1,
     name: "Ahmet Yılmaz",
-    location: "Niğde Merkez",
+    location: "İstanbul",
     rating: 5,
-    comment: "Otomatik kepenk montajımızı çok profesyonel bir şekilde yaptılar. Çok memnun kaldık, herkese tavsiye ederim.",
-    date: "2024-01-15"
+    comment: "Otomatik kepenk siparişim kargo ile geldi. Kurulum videosu sayesinde kolayca monte ettim. Çok memnun kaldım.",
+    date: "2024-05-15"
   },
   {
     id: 2,
     name: "Fatma Demir",
-    location: "Niğde",
-    rating: 5,
-    comment: "Güvenlik kepenklerini monte ettirdik. Kaliteli işçilik ve makul fiyat. Nigtel ekibine teşekkürler.",
-    date: "2024-02-20"
+    location: "Ankara",
+    rating: 4,
+    comment: "Güvenlik kepenklerini sipariş ettim. Kaliteli malzeme ve hızlı teslimat. Kurulum için yerel usta buldum.",
+    date: "2024-04-20"
   },
   {
     id: 3,
     name: "Mehmet Kaya",
-    location: "Niğde",
+    location: "İzmir",
     rating: 5,
-    comment: "Manuel kepenk ihtiyacımızı karşıladılar. Hızlı servis ve kaliteli ürünler için teşekkürler.",
+    comment: "Manuel kepenk ihtiyacımı karşıladılar. Kargo çok hızlı geldi ve ürün tam istediğim gibiydi.",
     date: "2024-03-10"
   },
   {
     id: 4,
     name: "Zeynep Öz",
-    location: "Niğde Merkez",
-    rating: 5,
-    comment: "Kepenk tamiri için aradığımızda çok hızlı gelip sorunu çözdüler. Güvenilir bir firma.",
-    date: "2024-03-25"
+    location: "Bursa",
+    rating: 4,
+    comment: "Ürün kalitesi çok iyi, kargo ambalajı güvenli. Kurulum rehberi detaylı anlatılmış.",
+    date: "2024-02-25"
   },
   {
     id: 5,
     name: "İbrahim Çelik",
-    location: "Niğde",
+    location: "Adana",
     rating: 5,
-    comment: "Otomatik kepenk sistemimiz 2 yıldır sorunsuz çalışıyor. İş kalitesi ve müşteri hizmeti mükemmel.",
-    date: "2024-04-10"
+    comment: "2 yıldır kullanıyorum, hiç sorun yaşamadım. Türkiye'nin her yerine gönderdikleri için çok avantajlı.",
+    date: "2023-12-10"
   },
   {
     id: 6,
     name: "Ayşe Kara",
-    location: "Niğde Merkez",
-    rating: 5,
-    comment: "Mağazamızın güvenlik kepenklerini yaptırdık. Hem güvenli hem de estetik oldu, çok memnunuz.",
-    date: "2024-04-20"
+    location: "Antalya",
+    rating: 4,
+    comment: "Fiyat performans açısından çok başarılı. Kargo ve kurulum desteği sayesinde sorunsuz monte ettik.",
+    date: "2023-11-20"
   },
   {
     id: 7,
     name: "Hasan Özkan",
-    location: "Niğde",
+    location: "Trabzon",
     rating: 5,
-    comment: "Kepenk bakım hizmeti için aradık, aynı gün gelip problemi çözdüler. Çok hızlı ve etkili hizmet.",
-    date: "2024-05-05"
+    comment: "Uzaktan sipariş vermeye çekiniyordum ama çok profesyonel hizmet aldım. Kesinlikle tavsiye ederim.",
+    date: "2023-10-05"
   },
   {
     id: 8,
     name: "Emine Şen",
-    location: "Niğde Merkez",
-    rating: 5,
-    comment: "Manuel kepenk montajından çok memnun kaldık. Uygun fiyat, kaliteli malzeme ve güvenilir hizmet.",
-    date: "2024-05-15"
+    location: "Konya",
+    rating: 4,
+    comment: "Manuel kepenk kalitesi çok iyi. Kargo süreci hızlı ve güvenli. Video rehber çok faydalı oldu.",
+    date: "2023-09-15"
   }
 ];
 
