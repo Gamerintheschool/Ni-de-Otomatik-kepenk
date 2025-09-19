@@ -60,46 +60,92 @@ export const TestimonialsPage = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Stats Section */}
+      {/* Recent Projects Preview - Moved Up */}
       <section className="py-20 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-              Rakamlarla Nigtel
+              Son Projelerimizden Örnekler
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Yılların tecrübesi ve müşteri memnuniyeti odaklı hizmet anlayışımızın sonuçları
+              Tüm Türkiye'ye gerçekleştirdiğimiz kepenk projeleri ve memnun müşterilerimiz
             </p>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
-                <div className="text-4xl font-bold text-slate-800 mb-2">500+</div>
-                <div className="text-gray-600">Tamamlanan Proje</div>
-              </div>
-            </div>
-            
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
-                <div className="text-4xl font-bold text-slate-800 mb-2">100%</div>
-                <div className="text-gray-600">Müşteri Memnuniyeti</div>
-              </div>
-            </div>
-            
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
-                <div className="text-4xl font-bold text-slate-800 mb-2">5+</div>
-                <div className="text-gray-600">Yıllık Tecrübe</div>
-              </div>
-            </div>
-            
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
-                <div className="text-4xl font-bold text-slate-800 mb-2">24/7</div>
-                <div className="text-gray-600">Acil Servis</div>
-              </div>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/wtn55zfu_1.png",
+                type: "Endüstriyel Kepenk", 
+                location: "İstanbul", 
+                desc: "Büyük sanayi kepenk sistemi" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/0jbdy4to_2.png",
+                type: "Otomatik Kepenk", 
+                location: "Ankara", 
+                desc: "Modern otomatik kepenk montajı" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/cltjq3ld_3.png",
+                type: "Güvenlik Kepenkleri", 
+                location: "İzmir", 
+                desc: "Residential güvenlik kepenk" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/hk95kfz2_4.png",
+                type: "Manuel Kepenk", 
+                location: "Bursa", 
+                desc: "Ekonomik manuel kepenk çözümü" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/s8oukewp_5.png",
+                type: "Endüstriyel Kepenk", 
+                location: "Adana", 
+                desc: "Büyük ölçekli sanayi kepenkleri" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/a2tfibuz_6.png",
+                type: "Otomatik Kepenk", 
+                location: "Antalya", 
+                desc: "Yüksek kalite otomatik sistem" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/ltihnlkd_7.png",
+                type: "Güvenlik Kepenkleri", 
+                location: "Trabzon", 
+                desc: "Dayanıklı güvenlik kepenk montajı" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/lmhtpegm_8.png",
+                type: "Manuel Kepenk", 
+                location: "Konya", 
+                desc: "Şık manuel kepenk tasarımı" 
+              },
+              { 
+                image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/083n5x6m_9.png",
+                type: "Residential Kepenk", 
+                location: "Samsun", 
+                desc: "Ev tipi kepenk sistemleri" 
+              }
+            ].map((project, index) => (
+              <Card key={index} className="hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                <CardContent className="p-0">
+                  <div className="relative">
+                    <img 
+                      src={project.image} 
+                      alt={project.desc}
+                      className="w-full h-64 object-cover rounded-t-lg"
+                    />
+                    <div className="absolute inset-0 bg-black bg-opacity-10 rounded-t-lg hover:bg-opacity-5 transition-all duration-300"></div>
+                  </div>
+                  <div className="p-6">
+                    <h3 className="font-semibold text-slate-900 mb-2 text-lg">{project.type}</h3>
+                    <p className="text-gray-600 text-sm mb-2">{project.desc}</p>
+                    <p className="text-gray-500 text-sm font-medium">{project.location}</p>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
