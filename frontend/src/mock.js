@@ -2,12 +2,12 @@
 
 export const companyInfo = {
   name: "Nigtel",
-  tagline: "Profesyonel Kepenk Çözümleri",
-  description: "Niğde ve çevresinde otomatik kepenk, manuel kepenk ve güvenlik kepenkleri konusunda uzman ekibimizle hizmet veriyoruz.",
+  tagline: "Türkiye'nin Kepenk Çözümleri",
+  description: "Otomatik, manuel ve güvenlik kepenklerinde uzman ekibimizle Niğde'den tüm Türkiye'ye hızlı ve güvenilir hizmet sunuyoruz.",
   phone: "0533 721 90 20",
   address: "Niğde Ata Sanayi",
   workingHours: "09:00 - 18:00",
-  serviceArea: "Niğde ve Çevresi"
+  serviceArea: "Tüm Türkiye"
 };
 
 export const services = [
