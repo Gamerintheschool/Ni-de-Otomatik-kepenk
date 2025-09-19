@@ -145,20 +145,48 @@ export const TestimonialsPage = ({ onNavigate }) => {
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-12">
               Son Projelerimizden Örnekler
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { type: "Otomatik Kepenk", location: "Niğde Merkez", desc: "Market kepenk montajı" },
-                { type: "Güvenlik Kepenkleri", location: "Niğde", desc: "Eczane güvenlik kepenkleri" },
-                { type: "Manuel Kepenk", location: "Niğde", desc: "Kuaför kepenk sistemleri" }
+                { 
+                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/wtn55zfu_1.png",
+                  type: "Otomatik Kepenk", 
+                  location: "Niğde", 
+                  desc: "Modern otomatik kepenk sistemi" 
+                },
+                { 
+                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/0jbdy4to_2.png",
+                  type: "Güvenlik Kepenkleri", 
+                  location: "Niğde Merkez", 
+                  desc: "Güvenlik kepenk montajı" 
+                },
+                { 
+                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/cltjq3ld_3.png",
+                  type: "Manuel Kepenk", 
+                  location: "Niğde", 
+                  desc: "Dayanıklı manuel kepenk" 
+                },
+                { 
+                  image: "https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/hk95kfz2_4.png",
+                  type: "Otomatik Kepenk", 
+                  location: "Niğde Merkez", 
+                  desc: "Profesyonel kepenk çözümü" 
+                }
               ].map((project, index) => (
-                <Card key={index} className="hover:shadow-lg transition-all duration-300">
-                  <CardContent className="p-6">
-                    <div className="bg-gradient-to-br from-slate-100 to-slate-200 rounded-lg h-48 mb-4 flex items-center justify-center">
-                      <span className="text-gray-500">Proje Görseli</span>
+                <Card key={index} className="hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+                  <CardContent className="p-0">
+                    <div className="relative">
+                      <img 
+                        src={project.image} 
+                        alt={project.desc}
+                        className="w-full h-48 object-cover rounded-t-lg"
+                      />
+                      <div className="absolute inset-0 bg-black bg-opacity-20 rounded-t-lg"></div>
                     </div>
-                    <h3 className="font-semibold text-slate-900 mb-2">{project.type}</h3>
-                    <p className="text-gray-600 text-sm mb-1">{project.desc}</p>
-                    <p className="text-gray-500 text-sm">{project.location}</p>
+                    <div className="p-4">
+                      <h3 className="font-semibold text-slate-900 mb-2">{project.type}</h3>
+                      <p className="text-gray-600 text-sm mb-1">{project.desc}</p>
+                      <p className="text-gray-500 text-sm">{project.location}</p>
+                    </div>
                   </CardContent>
                 </Card>
               ))}
