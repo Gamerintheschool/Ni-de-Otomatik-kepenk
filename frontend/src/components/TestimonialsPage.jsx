@@ -52,7 +52,6 @@ export const TestimonialsPage = ({ onNavigate }) => {
                       </div>
                       <div>
                         <p className="font-semibold text-slate-900 text-lg">{testimonial.name}</p>
-                        <p className="text-gray-600">{testimonial.business}</p>
                         <p className="text-sm text-gray-500">{testimonial.location}</p>
                       </div>
                     </div>
