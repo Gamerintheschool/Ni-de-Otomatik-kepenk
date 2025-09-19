@@ -23,12 +23,12 @@ export const HomePage = ({ onNavigate }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
-              Profesyonel
+              Türkiye'nin
               <span className="bg-gradient-to-r from-slate-700 to-slate-500 bg-clip-text text-transparent"> Kepenk </span>
               Çözümleri
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
-              {companyInfo.description}
+              Otomatik, manuel ve güvenlik kepenklerinde uzman ekibimizle Niğde'den tüm Türkiye'ye hızlı ve güvenilir hizmet sunuyoruz.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
