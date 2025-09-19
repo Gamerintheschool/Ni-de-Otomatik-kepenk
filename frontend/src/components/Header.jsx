@@ -17,9 +17,11 @@ export const Header = ({ currentPage, onNavigate }) => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center cursor-pointer" onClick={() => handleNavigation('/')}>
-            <div className="bg-gradient-to-r from-slate-800 to-slate-600 text-white px-4 py-2 rounded-lg font-bold text-xl">
-              {companyInfo.name}
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/79o41o19_LOGO.png" 
+              alt="Nigtel Logo" 
+              className="h-12 w-auto"
+            />
           </div>
 
           {/* Desktop Navigation */}
