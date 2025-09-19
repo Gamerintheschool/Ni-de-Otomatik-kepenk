@@ -29,12 +29,23 @@ export const TestimonialsPage = ({ onNavigate }) => {
               <Card key={testimonial.id} className="hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                 <CardContent className="p-8">
                   <div className="flex items-center mb-6">
-                    <div className="flex space-x-1">
+                    <div className="flex space-x-1 mr-4">
                       {[...Array(testimonial.rating)].map((_, i) => (
                         <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
                       ))}
                     </div>
-                    <span className="ml-2 text-sm text-gray-500">
+                    <div className="flex items-center">
+                      <div className="w-10 h-10 bg-gradient-to-br from-slate-100 to-slate-200 rounded-full flex items-center justify-center mr-3">
+                        <span className="text-slate-700 font-semibold">
+                          {testimonial.name.charAt(0)}
+                        </span>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-slate-900">{testimonial.name}</p>
+                        <p className="text-sm text-gray-500">{testimonial.location}</p>
+                      </div>
+                    </div>
+                    <span className="ml-auto text-sm text-gray-500">
                       {new Date(testimonial.date).toLocaleDateString('tr-TR')}
                     </span>
                   </div>
