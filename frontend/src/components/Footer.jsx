@@ -10,9 +10,11 @@ export const Footer = ({ onNavigate }) => {
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
-              <div className="bg-gradient-to-r from-white to-gray-200 text-slate-900 px-4 py-2 rounded-lg font-bold text-xl">
-                {companyInfo.name}
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_otomatik-kepenk/artifacts/79o41o19_LOGO.png" 
+                alt="Nigtel Logo" 
+                className="h-16 w-auto"
+              />
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               {companyInfo.description}
