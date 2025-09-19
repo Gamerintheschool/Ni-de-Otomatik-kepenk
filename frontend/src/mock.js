@@ -53,7 +53,6 @@ export const testimonials = [
   {
     id: 1,
     name: "Ahmet Yılmaz",
-    business: "Yılmaz Market",
     location: "Niğde Merkez",
     rating: 5,
     comment: "Otomatik kepenk montajımızı çok profesyonel bir şekilde yaptılar. Çok memnun kaldık, herkese tavsiye ederim.",
@@ -62,7 +61,6 @@ export const testimonials = [
   {
     id: 2,
     name: "Fatma Demir",
-    business: "Demir Eczanesi",
     location: "Niğde",
     rating: 5,
     comment: "Güvenlik kepenklerini monte ettirdik. Kaliteli işçilik ve makul fiyat. Nigtel ekibine teşekkürler.",
@@ -71,7 +69,6 @@ export const testimonials = [
   {
     id: 3,
     name: "Mehmet Kaya",
-    business: "Kaya Elektronik",
     location: "Niğde",
     rating: 5,
     comment: "Manuel kepenk ihtiyacımızı karşıladılar. Hızlı servis ve kaliteli ürünler için teşekkürler.",
@@ -80,11 +77,42 @@ export const testimonials = [
   {
     id: 4,
     name: "Zeynep Öz",
-    business: "Öz Kuaför",
     location: "Niğde Merkez",
     rating: 5,
     comment: "Kepenk tamiri için aradığımızda çok hızlı gelip sorunu çözdüler. Güvenilir bir firma.",
     date: "2024-03-25"
+  },
+  {
+    id: 5,
+    name: "İbrahim Çelik",
+    location: "Niğde",
+    rating: 5,
+    comment: "Otomatik kepenk sistemimiz 2 yıldır sorunsuz çalışıyor. İş kalitesi ve müşteri hizmeti mükemmel.",
+    date: "2024-04-10"
+  },
+  {
+    id: 6,
+    name: "Ayşe Kara",
+    location: "Niğde Merkez",
+    rating: 5,
+    comment: "Mağazamızın güvenlik kepenklerini yaptırdık. Hem güvenli hem de estetik oldu, çok memnunuz.",
+    date: "2024-04-20"
+  },
+  {
+    id: 7,
+    name: "Hasan Özkan",
+    location: "Niğde",
+    rating: 5,
+    comment: "Kepenk bakım hizmeti için aradık, aynı gün gelip problemi çözdüler. Çok hızlı ve etkili hizmet.",
+    date: "2024-05-05"
+  },
+  {
+    id: 8,
+    name: "Emine Şen",
+    location: "Niğde Merkez",
+    rating: 5,
+    comment: "Manuel kepenk montajından çok memnun kaldık. Uygun fiyat, kaliteli malzeme ve güvenilir hizmet.",
+    date: "2024-05-15"
   }
 ];
 
